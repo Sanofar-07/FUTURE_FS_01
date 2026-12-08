@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanofar Fathima's personal portfolio">
+  <title>Sanofar Fathima | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">SF<span>.</span></a>
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="Open navigation menu" aria-expanded="false"
+              aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">Hello, welcome to my portfolio</p>
+        <h1>Hi, I'm <span>Sanofar Fathima</span></h1>
+        <h2>AI &amp; Data Science Student</h2>
+        <p class="hero-description">
+          I’m an AI and Data Science student who enjoys learning new technologies
+          and building projects. Here’s a little about me and the work I’ve done.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View My Work</a>
+          <a class="button button-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get to know me</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+          <div class="about-mark" aria-hidden="true">SF</div>
+          <div>
+            <h3>A curious learner and aspiring developer</h3>
+            <p>
+              I’m Sanofar Fathima, an Artificial Intelligence and Data Science
+              student. I enjoy learning new technologies, solving problems,
+              and turning ideas into practical projects.
+            </p>
+            <p>
+              I’m continuously improving my technical skills and looking for
+              opportunities to learn, collaborate, and grow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What I’m learning</p>
+          <h2>Skills</h2>
+          <p>Some of the languages and tools I use.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-icon">01</span>
+            <h3>Programming</h3>
+            <p>Java, Python</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-icon">02</span>
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-icon">03</span>
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A few things I’ve worked on</p>
+          <h2>Projects</h2>
+          <p>Here are a few projects I’ve worked on.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+              alt="Laptop displaying a code editor"
+              loading="lazy">
+            <div class="project-content">
+              <p class="project-type">Web Development</p>
+              <h3>Personal Portfolio</h3>
+              <p>
+                My personal website, built to share a little about me, my skills,
+                and the projects I’ve worked on.
+              </p>
+              </p>
+              <a class="text-link" href="#home">View portfolio <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+              alt="Analytics dashboard with charts"
+              loading="lazy">
+            <div class="project-content">
+              <p class="project-type">Educational Technology</p>
+              <h3>Voice Controlled Learning Games</h3>
+              <p>
+                An interactive learning game that allows users to control gameplay using
+                voice commands. Developed to make learning more engaging and accessible,
+                the project combines voice interaction with educational activities.
+              </p>
+              <a class="text-link" href="#contact">Ask me about this project <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="resume">
+      <div class="container resume-panel">
+        <div>
+          <p class="eyebrow">Want to know more?</p>
+          <h2>My Resume</h2>
+          <p>Download my resume to learn more about my education and experience.</p>
+        </div>
+        <a class="button button-primary" href="resume.pdf" download>
+          Download Resume <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Contact Me</h2>
+          <p>
+            Have a question or an opportunity to discuss? Send me a message
+            using the form.
+          </p>
+          <p class="contact-note">
+            The form opens your email application with your message ready to send.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text"
+                 placeholder="Enter your name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email"
+                 placeholder="Enter your email" required>
+
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message..." required></textarea>
+
+          <button class="button button-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Sanofar Fathima. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
