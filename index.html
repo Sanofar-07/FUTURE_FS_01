@@ -170,11 +170,17 @@
             using the form.
           </p>
           <p class="contact-note">
-            The form opens your email application with your message ready to send.
+            Your message will be sent directly through my contact form.
           </p>
         </div>
 
-        <form class="contact-form" id="contact-form">
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://formspree.io/f/mwlbbpzl"
+          method="POST"
+        >
+         
           <label for="name">Your name</label>
           <input id="name" name="name" type="text"
                  placeholder="Enter your name" required>
